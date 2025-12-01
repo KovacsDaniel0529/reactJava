@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JpaBuddyIdeaProjectConfig" newRepositoryParent="org.springframework.data.jpa.repository.JpaRepository">
+    <option name="reLastEntityCreationPackage" value="eazystore/src/main/java/com/eazybytes/eazystore/entity" />
+    <option name="reverseEngineeringLastDbConnectionId" value="85ccd7f2-1143-42f3-a670-8f1d21c0decc" />
+  </component>
+</project>
